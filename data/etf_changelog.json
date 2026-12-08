@@ -4,6 +4,149 @@
   "note": "Storico movimenti Layer 2 — aggiornato ogni sera da fetch_rwm.py",
   "entries": [
     {
+      "data": "08/12/2026 06:34",
+      "regime": "NEUTRO",
+      "n_entrati": 13,
+      "n_usciti": 27,
+      "entrati": [
+        {
+          "ticker": "EBIZ.MI",
+          "source": "tematici/digitale"
+        },
+        {
+          "ticker": "ESGO.MI",
+          "source": "tematici/media"
+        },
+        {
+          "ticker": "ICBR.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "ISPY.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "SDG9.MI",
+          "source": "tematici/acqua"
+        },
+        {
+          "ticker": "STWX.MI",
+          "source": "settoriali/europa"
+        },
+        {
+          "ticker": "SXLB.MI",
+          "source": "settoriali/usa"
+        },
+        {
+          "ticker": "SXLC.MI",
+          "source": "settoriali/usa"
+        },
+        {
+          "ticker": "WCOD.MI",
+          "source": "settoriali/mondo"
+        },
+        {
+          "ticker": "WIND.MI",
+          "source": "settoriali/mondo"
+        },
+        {
+          "ticker": "WMAT.MI",
+          "source": "settoriali/mondo"
+        },
+        {
+          "ticker": "WUTI.MI",
+          "source": "settoriali/mondo"
+        },
+        {
+          "ticker": "XRES.MI",
+          "source": "tematici/infrastrutture"
+        }
+      ],
+      "usciti": [
+        {
+          "ticker": "AQWA.MI"
+        },
+        {
+          "ticker": "ARMR.MI"
+        },
+        {
+          "ticker": "BIOT.MI"
+        },
+        {
+          "ticker": "CROP.MI"
+        },
+        {
+          "ticker": "DFNS.MI"
+        },
+        {
+          "ticker": "DPAY.MI"
+        },
+        {
+          "ticker": "HDRO.MI"
+        },
+        {
+          "ticker": "HTWO.MI"
+        },
+        {
+          "ticker": "HYGN.MI"
+        },
+        {
+          "ticker": "INFR.MI"
+        },
+        {
+          "ticker": "NTSG.MI"
+        },
+        {
+          "ticker": "NTSX.MI"
+        },
+        {
+          "ticker": "REUS.MI"
+        },
+        {
+          "ticker": "RNRG.MI"
+        },
+        {
+          "ticker": "ROE.MI"
+        },
+        {
+          "ticker": "SXLI.MI"
+        },
+        {
+          "ticker": "VUSA.MI"
+        },
+        {
+          "ticker": "WATC.MI"
+        },
+        {
+          "ticker": "WDNA.MI"
+        },
+        {
+          "ticker": "WRTY.MI"
+        },
+        {
+          "ticker": "WS5X.MI"
+        },
+        {
+          "ticker": "WSPE.MI"
+        },
+        {
+          "ticker": "WSPX.MI"
+        },
+        {
+          "ticker": "WWRD.MI"
+        },
+        {
+          "ticker": "XDG6.MI"
+        },
+        {
+          "ticker": "XGEN.MI"
+        },
+        {
+          "ticker": "XSGI.MI"
+        }
+      ]
+    },
+    {
       "data": "05/12/2026 02:07",
       "regime": "NEUTRO",
       "n_entrati": 17,
