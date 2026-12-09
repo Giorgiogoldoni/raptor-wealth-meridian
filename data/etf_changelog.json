@@ -4,6 +4,131 @@
   "note": "Storico movimenti Layer 2 — aggiornato ogni sera da fetch_rwm.py",
   "entries": [
     {
+      "data": "09/12/2026 04:22",
+      "regime": "NEUTRO",
+      "n_entrati": 13,
+      "n_usciti": 21,
+      "entrati": [
+        {
+          "ticker": "AI4UJ.MI",
+          "source": "tematici/ai_tech"
+        },
+        {
+          "ticker": "ARMR.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "BTECH.MI",
+          "source": "tematici/crypto"
+        },
+        {
+          "ticker": "BUG.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "ESPY.MI",
+          "source": "tematici/media"
+        },
+        {
+          "ticker": "FAMMAI.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "GDXJ.MI",
+          "source": "tematici/risorse"
+        },
+        {
+          "ticker": "HEAL.MI",
+          "source": "tematici/salute"
+        },
+        {
+          "ticker": "LOCK.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "STPX.MI",
+          "source": "settoriali/europa"
+        },
+        {
+          "ticker": "STQX.MI",
+          "source": "settoriali/europa"
+        },
+        {
+          "ticker": "WCBR.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "WSLV.MI",
+          "source": "tematici/risorse"
+        }
+      ],
+      "usciti": [
+        {
+          "ticker": "BRIJ.MI"
+        },
+        {
+          "ticker": "EEA.MI"
+        },
+        {
+          "ticker": "EPRE.MI"
+        },
+        {
+          "ticker": "ESGO.MI"
+        },
+        {
+          "ticker": "FOFD.MI"
+        },
+        {
+          "ticker": "IBZL.MI"
+        },
+        {
+          "ticker": "NTSG.MI"
+        },
+        {
+          "ticker": "NTSX.MI"
+        },
+        {
+          "ticker": "SDG9.MI"
+        },
+        {
+          "ticker": "STUX.MI"
+        },
+        {
+          "ticker": "SXLB.MI"
+        },
+        {
+          "ticker": "VUSA.MI"
+        },
+        {
+          "ticker": "WIND.MI"
+        },
+        {
+          "ticker": "WMAT.MI"
+        },
+        {
+          "ticker": "WRTY.MI"
+        },
+        {
+          "ticker": "WS5X.MI"
+        },
+        {
+          "ticker": "WSPE.MI"
+        },
+        {
+          "ticker": "WSPX.MI"
+        },
+        {
+          "ticker": "WUTI.MI"
+        },
+        {
+          "ticker": "WWRD.MI"
+        },
+        {
+          "ticker": "XRES.MI"
+        }
+      ]
+    },
+    {
       "data": "08/12/2026 06:34",
       "regime": "NEUTRO",
       "n_entrati": 13,
