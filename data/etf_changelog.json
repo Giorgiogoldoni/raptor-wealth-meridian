@@ -4,6 +4,123 @@
   "note": "Storico movimenti Layer 2 — aggiornato ogni sera da fetch_rwm.py",
   "entries": [
     {
+      "data": "12/12/2026 10:19",
+      "regime": "RALLENTAMENTO",
+      "n_entrati": 2,
+      "n_usciti": 33,
+      "entrati": [
+        {
+          "ticker": "CIT.MI",
+          "source": "tematici/infrastrutture"
+        },
+        {
+          "ticker": "HERU.MI",
+          "source": "tematici/altro"
+        }
+      ],
+      "usciti": [
+        {
+          "ticker": "AUCO.MI"
+        },
+        {
+          "ticker": "BUG.MI"
+        },
+        {
+          "ticker": "CITE.MI"
+        },
+        {
+          "ticker": "CITY.MI"
+        },
+        {
+          "ticker": "COPM.MI"
+        },
+        {
+          "ticker": "COPX.MI"
+        },
+        {
+          "ticker": "DFND.MI"
+        },
+        {
+          "ticker": "DFNS.MI"
+        },
+        {
+          "ticker": "DGTL.MI"
+        },
+        {
+          "ticker": "EPRE.MI"
+        },
+        {
+          "ticker": "FAMMAI.MI"
+        },
+        {
+          "ticker": "GDX.MI"
+        },
+        {
+          "ticker": "GDXJ.MI"
+        },
+        {
+          "ticker": "GOAI.MI"
+        },
+        {
+          "ticker": "ICBR.MI"
+        },
+        {
+          "ticker": "IVDF.DE"
+        },
+        {
+          "ticker": "LOCK.MI"
+        },
+        {
+          "ticker": "METL.MI"
+        },
+        {
+          "ticker": "NTSG.MI"
+        },
+        {
+          "ticker": "NTSX.MI"
+        },
+        {
+          "ticker": "QNTM.MI"
+        },
+        {
+          "ticker": "SILV.MI"
+        },
+        {
+          "ticker": "STQX.MI"
+        },
+        {
+          "ticker": "STTX.MI"
+        },
+        {
+          "ticker": "VUSA.MI"
+        },
+        {
+          "ticker": "WCBR.MI"
+        },
+        {
+          "ticker": "WCOD.MI"
+        },
+        {
+          "ticker": "WRTY.MI"
+        },
+        {
+          "ticker": "WS5X.MI"
+        },
+        {
+          "ticker": "WSLV.MI"
+        },
+        {
+          "ticker": "WSPE.MI"
+        },
+        {
+          "ticker": "WSPX.MI"
+        },
+        {
+          "ticker": "WWRD.MI"
+        }
+      ]
+    },
+    {
       "data": "11/12/2026 09:53",
       "regime": "RALLENTAMENTO",
       "n_entrati": 2,
