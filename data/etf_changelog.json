@@ -4,6 +4,56 @@
   "note": "Storico movimenti Layer 2 — aggiornato ogni sera da fetch_rwm.py",
   "entries": [
     {
+      "data": "18/12/2026 23:12",
+      "regime": "NEUTRO",
+      "n_entrati": 4,
+      "n_usciti": 8,
+      "entrati": [
+        {
+          "ticker": "AIAI.MI",
+          "source": "tematici/ai_tech"
+        },
+        {
+          "ticker": "FAMMWS.MI",
+          "source": "tematici/semiconduttori"
+        },
+        {
+          "ticker": "VPN.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "WTRE.MI",
+          "source": "tematici/acqua"
+        }
+      ],
+      "usciti": [
+        {
+          "ticker": "NTSG.MI"
+        },
+        {
+          "ticker": "NTSX.MI"
+        },
+        {
+          "ticker": "VUSA.MI"
+        },
+        {
+          "ticker": "WRTY.MI"
+        },
+        {
+          "ticker": "WS5X.MI"
+        },
+        {
+          "ticker": "WSPE.MI"
+        },
+        {
+          "ticker": "WSPX.MI"
+        },
+        {
+          "ticker": "WWRD.MI"
+        }
+      ]
+    },
+    {
       "data": "17/12/2026 23:11",
       "regime": "NEUTRO",
       "n_entrati": 1,
