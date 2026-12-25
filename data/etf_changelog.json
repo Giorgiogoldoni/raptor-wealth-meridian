@@ -4,6 +4,42 @@
   "note": "Storico movimenti Layer 2 — aggiornato ogni sera da fetch_rwm.py",
   "entries": [
     {
+      "data": "25/12/2026 23:36",
+      "regime": "ESPANSIONE",
+      "n_entrati": 0,
+      "n_usciti": 9,
+      "entrati": [],
+      "usciti": [
+        {
+          "ticker": "DFNS.MI"
+        },
+        {
+          "ticker": "NTSG.MI"
+        },
+        {
+          "ticker": "NTSX.MI"
+        },
+        {
+          "ticker": "VUSA.MI"
+        },
+        {
+          "ticker": "WRTY.MI"
+        },
+        {
+          "ticker": "WS5X.MI"
+        },
+        {
+          "ticker": "WSPE.MI"
+        },
+        {
+          "ticker": "WSPX.MI"
+        },
+        {
+          "ticker": "WWRD.MI"
+        }
+      ]
+    },
+    {
       "data": "24/12/2026 23:48",
       "regime": "ESPANSIONE",
       "n_entrati": 3,
