@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-24T23:48:48.789361+00:00",
-    "updated_it": "24/12/2026 23:48",
+    "updated": "2026-12-25T23:36:13.627151+00:00",
+    "updated_it": "25/12/2026 23:36",
     "source": "yfinance autonomo — RWM v2",
     "n_layer1": 85,
     "n_layer2": 108,
@@ -12,44 +12,44 @@
   "regime": {
     "globale": {
       "signal": "ESPANSIONE",
-      "score": 65.6,
-      "livello_suggerito": 7
+      "score": 64.0,
+      "livello_suggerito": 5
     },
     "usa": {
       "signal": "ESPANSIONE",
-      "score": 64.1,
+      "score": 60.8,
       "vix": 14.82,
       "momentum_sp500_20d": 3.45,
-      "curve_us_2y10y": 0.698
+      "curve_us_2y10y": 0.5
     },
     "eu": {
       "signal": "ESPANSIONE",
-      "score": 70.0,
+      "score": 69.1,
       "vol_stoxx50_20d": 13.12,
       "momentum_stoxx50_20d": 4.03,
       "spread_btp_bund_proxy": 2.067
     },
     "asia": {
-      "signal": "NEUTRO",
-      "score": 59.7,
-      "vol_nikkei_20d": 27.13,
-      "momentum_nikkei_20d": 5.59,
-      "momentum_hsi_20d": 2.86
+      "signal": "ESPANSIONE",
+      "score": 60.0,
+      "vol_nikkei_20d": 26.31,
+      "momentum_nikkei_20d": 5.42,
+      "momentum_hsi_20d": 2.12
     },
     "em": {
       "signal": "ESPANSIONE",
-      "score": 69.9,
+      "score": 69.5,
       "momentum_em_20d": 2.68,
       "vol_em_20d": 26.91
     },
     "bond": {
-      "curve_us_2y10y": 0.698,
-      "curve_us_signal": "normale",
+      "curve_us_2y10y": null,
+      "curve_us_signal": "sconosciuto",
       "spread_hy": 1.748,
       "spread_hy_signal": "restringimento",
       "spread_em": -0.035,
       "spread_em_signal": "positivo",
-      "usd_momentum": 2.53,
+      "usd_momentum": 2.5,
       "usd_signal": "forte",
       "raccomandazione": {
         "duration": "media",
@@ -79,7 +79,7 @@
         "C6"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "2LVE.MI": {
       "ok": false,
@@ -93,7 +93,7 @@
         "A9"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "2NVD.MI": {
       "ok": false,
@@ -107,7 +107,7 @@
         "A9"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "3EUL.MI": {
       "ok": true,
@@ -148,7 +148,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "3NVD.MI": {
       "ok": true,
@@ -185,7 +185,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "3USL.MI": {
       "ok": true,
@@ -226,7 +226,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "AGGH.MI": {
       "ok": true,
@@ -287,7 +287,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "AIGA.MI": {
       "ok": true,
@@ -336,7 +336,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CMOD.MI": {
       "ok": true,
@@ -376,7 +376,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "COPA.MI": {
       "ok": true,
@@ -426,7 +426,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CSPX.MI": {
       "ok": false,
@@ -443,7 +443,7 @@
         "A9"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "DFNS.MI": {
       "ok": true,
@@ -479,7 +479,7 @@
       "scenari": {},
       "raptor_score": 47.1,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "DHS.MI": {
       "ok": true,
@@ -522,7 +522,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "DHYA.MI": {
       "ok": false,
@@ -540,7 +540,7 @@
         "A8"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "EMBE.MI": {
       "ok": true,
@@ -592,7 +592,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EMDV.MI": {
       "ok": true,
@@ -635,7 +635,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EQQQ.MI": {
       "ok": true,
@@ -680,7 +680,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "ERNX.MI": {
       "ok": false,
@@ -697,7 +697,7 @@
         "A3"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "ESGE.MI": {
       "ok": true,
@@ -744,7 +744,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EUDV.MI": {
       "ok": true,
@@ -788,7 +788,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EUHA.MI": {
       "ok": true,
@@ -830,7 +830,7 @@
       "scenari": {},
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EUHI.MI": {
       "ok": true,
@@ -881,7 +881,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EUNH.MI": {
       "ok": false,
@@ -898,7 +898,7 @@
         "C7"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "EXV1.DE": {
       "ok": true,
@@ -945,7 +945,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EXX5.DE": {
       "ok": true,
@@ -994,7 +994,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EXXW.DE": {
       "ok": true,
@@ -1039,7 +1039,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "FGEQ.MI": {
       "ok": false,
@@ -1057,7 +1057,7 @@
         "C8"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "GOM.MI": {
       "ok": true,
@@ -1101,7 +1101,7 @@
       "scenari": {},
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "HYLD.MI": {
       "ok": true,
@@ -1155,7 +1155,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IBTE.MI": {
       "ok": false,
@@ -1169,7 +1169,7 @@
         "A2"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "IBTM.MI": {
       "ok": true,
@@ -1226,7 +1226,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IDVY.MI": {
       "ok": true,
@@ -1275,7 +1275,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IEAC.MI": {
       "ok": true,
@@ -1328,7 +1328,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IEAG.MI": {
       "ok": true,
@@ -1378,7 +1378,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IFFF.MI": {
       "ok": true,
@@ -1427,7 +1427,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IGLO.MI": {
       "ok": false,
@@ -1446,7 +1446,7 @@
         "A6"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "IHYU.MI": {
       "ok": true,
@@ -1498,7 +1498,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IPRP.MI": {
       "ok": true,
@@ -1546,7 +1546,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IS3N.MI": {
       "ok": false,
@@ -1564,7 +1564,7 @@
         "A9"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "ISPA.DE": {
       "ok": true,
@@ -1604,7 +1604,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IU0E.MI": {
       "ok": true,
@@ -1652,7 +1652,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IUIT.MI": {
       "ok": false,
@@ -1666,7 +1666,7 @@
         "A9"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "IUSA.MI": {
       "ok": true,
@@ -1715,7 +1715,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IWDP.MI": {
       "ok": true,
@@ -1763,7 +1763,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "JNHD.MI": {
       "ok": false,
@@ -1777,7 +1777,7 @@
         "A7"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "JPNH.MI": {
       "ok": true,
@@ -1820,7 +1820,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "L2SP.MI": {
       "ok": false,
@@ -1834,7 +1834,7 @@
         "A9"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "MEUD.MI": {
       "ok": true,
@@ -1870,7 +1870,7 @@
       "scenari": {},
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "NTSG.MI": {
       "ok": true,
@@ -1905,7 +1905,7 @@
       "scenari": {},
       "raptor_score": 48.5,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "NTSX.MI": {
       "ok": true,
@@ -1940,7 +1940,7 @@
       "scenari": {},
       "raptor_score": 48.6,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "NTSZ.MI": {
       "ok": true,
@@ -1974,7 +1974,7 @@
       "scenari": {},
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "PHAU.MI": {
       "ok": true,
@@ -2029,7 +2029,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "QNTM.MI": {
       "ok": true,
@@ -2063,7 +2063,7 @@
       "scenari": {},
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "QQQ3.MI": {
       "ok": true,
@@ -2104,7 +2104,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "RARE.MI": {
       "ok": true,
@@ -2137,7 +2137,7 @@
       "scenari": {},
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "REET.MI": {
       "ok": false,
@@ -2152,7 +2152,7 @@
         "A6"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "SEMB.MI": {
       "ok": false,
@@ -2166,7 +2166,7 @@
         "C7"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "SILVER.MI": {
       "ok": false,
@@ -2182,7 +2182,7 @@
         "A9"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "SMART.MI": {
       "ok": true,
@@ -2224,7 +2224,7 @@
       "scenari": {},
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SMH.MI": {
       "ok": true,
@@ -2265,7 +2265,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "STHE.MI": {
       "ok": true,
@@ -2316,7 +2316,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SWDA.MI": {
       "ok": true,
@@ -2369,7 +2369,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SXRM.MI": {
       "ok": false,
@@ -2385,7 +2385,7 @@
         "C5"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "SXRV.MI": {
       "ok": false,
@@ -2404,7 +2404,7 @@
         "A5"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "TDIV.MI": {
       "ok": true,
@@ -2449,7 +2449,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "UC44.MI": {
       "ok": false,
@@ -2463,7 +2463,7 @@
         "A9"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "VAGE.MI": {
       "ok": false,
@@ -2484,7 +2484,7 @@
         "A7"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "VAPX.MI": {
       "ok": true,
@@ -2529,7 +2529,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "VHYL.MI": {
       "ok": true,
@@ -2575,7 +2575,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "VUSA.MI": {
       "ok": true,
@@ -2619,7 +2619,7 @@
       },
       "raptor_score": 44.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "VWCE.DE": {
       "ok": true,
@@ -2667,7 +2667,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WENT.MI": {
       "ok": false,
@@ -2683,7 +2683,7 @@
         "C8"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "WHCS.MI": {
       "ok": true,
@@ -2717,7 +2717,7 @@
       "scenari": {},
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WRTY.MI": {
       "ok": true,
@@ -2750,7 +2750,7 @@
       "scenari": {},
       "raptor_score": 30.9,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WS5X.MI": {
       "ok": true,
@@ -2786,7 +2786,7 @@
       },
       "raptor_score": 32.1,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WSPE.MI": {
       "ok": true,
@@ -2819,7 +2819,7 @@
       "scenari": {},
       "raptor_score": 34.5,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WSPX.MI": {
       "ok": true,
@@ -2857,7 +2857,7 @@
       },
       "raptor_score": 45.8,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WWRD.MI": {
       "ok": true,
@@ -2889,7 +2889,7 @@
       "scenari": {},
       "raptor_score": 44.4,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XAIX.MI": {
       "ok": true,
@@ -2929,7 +2929,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XDWT.MI": {
       "ok": true,
@@ -2973,7 +2973,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XEOD.MI": {
       "ok": false,
@@ -2989,7 +2989,7 @@
         "A2"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "XEON.MI": {
       "ok": true,
@@ -3052,7 +3052,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XREA.MI": {
       "ok": false,
@@ -3067,7 +3067,7 @@
         "A6"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "XUCS.MI": {
       "ok": false,
@@ -3080,7 +3080,7 @@
         "A6"
       ],
       "source": "levels",
-      "ts": "2026-12-24T23:48:48.789361+00:00"
+      "ts": "2026-12-25T23:36:13.627151+00:00"
     },
     "XUTC.MI": {
       "ok": true,
@@ -3126,7 +3126,7 @@
       },
       "raptor_score": null,
       "raptor_signal": null,
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CSNDX.MI": {
       "ok": true,
@@ -3164,7 +3164,7 @@
       },
       "raptor_score": 72.9,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "TUR.PA": {
       "ok": true,
@@ -3175,17 +3175,17 @@
       "geo": "",
       "livelli": [],
       "source": "geografia/paesi",
-      "price": 46.57,
-      "chg_1w": 2.94,
-      "chg_1m": 2.92,
-      "chg_3m": -8.65,
-      "chg_6m": -5.7,
-      "chg_ytd": 12.07,
-      "chg_1y": 14.72,
-      "total_return_1y": 14.72,
-      "volatility_1y": 27.85,
-      "var_95_1y": 44.95,
-      "sharpe_1y": 0.37,
+      "price": 46.93,
+      "chg_1w": 5.08,
+      "chg_1m": 6.33,
+      "chg_3m": -5.9,
+      "chg_6m": -7.25,
+      "chg_ytd": 12.93,
+      "chg_1y": 15.6,
+      "total_return_1y": 15.6,
+      "volatility_1y": 27.8,
+      "var_95_1y": 44.83,
+      "sharpe_1y": 0.39,
       "max_dd_1y": -18.99,
       "div_yield": null,
       "dividends_ttm": null,
@@ -3206,7 +3206,7 @@
       },
       "raptor_score": 66.2,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "QTOP.MI": {
       "ok": true,
@@ -3235,7 +3235,7 @@
       "scenari": {},
       "raptor_score": 65.9,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "LCCN.MI": {
       "ok": true,
@@ -3273,7 +3273,7 @@
       },
       "raptor_score": 58.4,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WNAS.MI": {
       "ok": true,
@@ -3302,7 +3302,7 @@
       "scenari": {},
       "raptor_score": 54.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "INDO.PA": {
       "ok": true,
@@ -3313,17 +3313,17 @@
       "geo": "",
       "livelli": [],
       "source": "geografia/paesi",
-      "price": 66.96,
-      "chg_1w": 4.07,
-      "chg_1m": 1.89,
-      "chg_3m": -1.67,
-      "chg_6m": 2.03,
-      "chg_ytd": -38.92,
-      "chg_1y": -37.76,
-      "total_return_1y": -37.76,
-      "volatility_1y": 34.57,
-      "var_95_1y": 59.85,
-      "sharpe_1y": -1.47,
+      "price": 67.12,
+      "chg_1w": 4.5,
+      "chg_1m": 2.44,
+      "chg_3m": -0.96,
+      "chg_6m": 1.41,
+      "chg_ytd": -38.77,
+      "chg_1y": -37.61,
+      "total_return_1y": -37.61,
+      "volatility_1y": 34.51,
+      "var_95_1y": 59.71,
+      "sharpe_1y": -1.46,
       "max_dd_1y": -50.15,
       "div_yield": null,
       "dividends_ttm": null,
@@ -3340,7 +3340,7 @@
       },
       "raptor_score": 53.1,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IAEX.AS": {
       "ok": true,
@@ -3351,19 +3351,19 @@
       "geo": "",
       "livelli": [],
       "source": "geografia/paesi",
-      "price": 113.1,
-      "chg_1w": 2.48,
-      "chg_1m": 6.25,
-      "chg_3m": 2.56,
-      "chg_6m": 7.25,
-      "chg_ytd": 19.53,
-      "chg_1y": 22.79,
-      "total_return_1y": 24.73,
-      "volatility_1y": 13.9,
-      "var_95_1y": 21.57,
-      "sharpe_1y": 1.23,
+      "price": 113.8,
+      "chg_1w": 4.79,
+      "chg_1m": 4.61,
+      "chg_3m": 2.77,
+      "chg_6m": 6.37,
+      "chg_ytd": 20.27,
+      "chg_1y": 23.55,
+      "total_return_1y": 25.48,
+      "volatility_1y": 13.88,
+      "var_95_1y": 21.51,
+      "sharpe_1y": 1.27,
       "max_dd_1y": -6.84,
-      "div_yield": 1.94,
+      "div_yield": 1.93,
       "dividends_ttm": 2.1907,
       "bond_profile": null,
       "scenari": {
@@ -3382,7 +3382,7 @@
       },
       "raptor_score": 53.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SP1E.MI": {
       "ok": true,
@@ -3411,7 +3411,7 @@
       "scenari": {},
       "raptor_score": 52.4,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XCS4.DE": {
       "ok": true,
@@ -3449,7 +3449,7 @@
       },
       "raptor_score": 52.1,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "HSTE.MI": {
       "ok": true,
@@ -3483,7 +3483,7 @@
       },
       "raptor_score": 51.3,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WRD.PA": {
       "ok": true,
@@ -3494,19 +3494,19 @@
       "geo": "",
       "livelli": [],
       "source": "geografia/paesi",
-      "price": 44.237,
-      "chg_1w": 5.5,
-      "chg_1m": 3.45,
-      "chg_3m": 1.78,
-      "chg_6m": 4.93,
-      "chg_ytd": 17.91,
-      "chg_1y": 17.77,
-      "total_return_1y": 19.17,
-      "volatility_1y": 17.31,
-      "var_95_1y": 27.44,
-      "sharpe_1y": 0.74,
+      "price": 44.491,
+      "chg_1w": 6.44,
+      "chg_1m": 5.92,
+      "chg_3m": 2.61,
+      "chg_6m": 4.89,
+      "chg_ytd": 18.59,
+      "chg_1y": 18.45,
+      "total_return_1y": 19.84,
+      "volatility_1y": 17.28,
+      "var_95_1y": 27.37,
+      "sharpe_1y": 0.77,
       "max_dd_1y": -7.46,
-      "div_yield": 1.4,
+      "div_yield": 1.39,
       "dividends_ttm": 0.6194,
       "bond_profile": null,
       "scenari": {
@@ -3521,7 +3521,7 @@
       },
       "raptor_score": 49.4,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CN1.PA": {
       "ok": true,
@@ -3532,17 +3532,17 @@
       "geo": "",
       "livelli": [],
       "source": "geografia/paesi",
-      "price": 743.5,
-      "chg_1w": 3.93,
-      "chg_1m": 3.77,
-      "chg_3m": 4.91,
-      "chg_6m": 5.85,
-      "chg_ytd": 13.39,
-      "chg_1y": 14.86,
-      "total_return_1y": 14.86,
-      "volatility_1y": 15.12,
-      "var_95_1y": 24.01,
-      "sharpe_1y": 0.68,
+      "price": 746.9,
+      "chg_1w": 5.35,
+      "chg_1m": 4.95,
+      "chg_3m": 5.96,
+      "chg_6m": 6.34,
+      "chg_ytd": 13.91,
+      "chg_1y": 15.39,
+      "total_return_1y": 15.39,
+      "volatility_1y": 15.1,
+      "var_95_1y": 23.95,
+      "sharpe_1y": 0.71,
       "max_dd_1y": -9.33,
       "div_yield": null,
       "dividends_ttm": null,
@@ -3563,7 +3563,7 @@
       },
       "raptor_score": 48.4,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WMIB.MI": {
       "ok": true,
@@ -3597,7 +3597,7 @@
       },
       "raptor_score": 48.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "DJE.PA": {
       "ok": true,
@@ -3608,19 +3608,19 @@
       "geo": "",
       "livelli": [],
       "source": "geografia/paesi",
-      "price": 472.0,
-      "chg_1w": 4.58,
-      "chg_1m": 2.66,
-      "chg_3m": 3.51,
-      "chg_6m": 2.46,
-      "chg_ytd": 14.92,
-      "chg_1y": 14.71,
-      "total_return_1y": 16.13,
-      "volatility_1y": 12.65,
-      "var_95_1y": 19.95,
-      "sharpe_1y": 0.8,
+      "price": 475.25,
+      "chg_1w": 5.21,
+      "chg_1m": 3.97,
+      "chg_3m": 4.13,
+      "chg_6m": 2.36,
+      "chg_ytd": 15.71,
+      "chg_1y": 15.5,
+      "total_return_1y": 16.91,
+      "volatility_1y": 12.64,
+      "var_95_1y": 19.9,
+      "sharpe_1y": 0.85,
       "max_dd_1y": -7.34,
-      "div_yield": 1.42,
+      "div_yield": 1.41,
       "dividends_ttm": 6.69,
       "bond_profile": null,
       "scenari": {
@@ -3639,7 +3639,7 @@
       },
       "raptor_score": 47.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SPY5.MI": {
       "ok": true,
@@ -3677,7 +3677,7 @@
       },
       "raptor_score": 46.9,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "FMI.MI": {
       "ok": true,
@@ -3715,7 +3715,7 @@
       },
       "raptor_score": 46.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XPQP.DE": {
       "ok": true,
@@ -3753,7 +3753,7 @@
       },
       "raptor_score": 45.1,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "LGUS.MI": {
       "ok": true,
@@ -3791,7 +3791,7 @@
       },
       "raptor_score": 44.7,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CSMIB.MI": {
       "ok": true,
@@ -3829,7 +3829,7 @@
       },
       "raptor_score": 41.3,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IMIB.MI": {
       "ok": true,
@@ -3871,7 +3871,7 @@
       },
       "raptor_score": 41.2,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "FLXU.MI": {
       "ok": true,
@@ -3909,7 +3909,7 @@
       },
       "raptor_score": 39.3,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "C40.PA": {
       "ok": true,
@@ -3920,17 +3920,17 @@
       "geo": "",
       "livelli": [],
       "source": "geografia/paesi",
-      "price": 147.94,
-      "chg_1w": 2.61,
-      "chg_1m": 4.45,
-      "chg_3m": 4.79,
-      "chg_6m": -0.95,
-      "chg_ytd": 2.51,
-      "chg_1y": 3.7,
-      "total_return_1y": 3.7,
-      "volatility_1y": 16.4,
-      "var_95_1y": 26.75,
-      "sharpe_1y": 0.01,
+      "price": 148.66,
+      "chg_1w": 4.59,
+      "chg_1m": 4.76,
+      "chg_3m": 5.3,
+      "chg_6m": 0.13,
+      "chg_ytd": 3.01,
+      "chg_1y": 4.21,
+      "total_return_1y": 4.21,
+      "volatility_1y": 16.37,
+      "var_95_1y": 26.68,
+      "sharpe_1y": 0.04,
       "max_dd_1y": -12.87,
       "div_yield": null,
       "dividends_ttm": null,
@@ -3951,7 +3951,7 @@
       },
       "raptor_score": 38.9,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XSMI.MI": {
       "ok": true,
@@ -3993,7 +3993,7 @@
       },
       "raptor_score": 38.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "UKE.MI": {
       "ok": true,
@@ -4027,7 +4027,7 @@
       },
       "raptor_score": 37.6,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "VJPE.MI": {
       "ok": true,
@@ -4061,7 +4061,7 @@
       },
       "raptor_score": 36.1,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EXS1.DE": {
       "ok": true,
@@ -4103,7 +4103,7 @@
       },
       "raptor_score": 35.9,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "D5BI.DE": {
       "ok": true,
@@ -4141,7 +4141,7 @@
       },
       "raptor_score": 35.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IS3U.DE": {
       "ok": true,
@@ -4179,7 +4179,7 @@
       },
       "raptor_score": 34.7,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "MCHN.MI": {
       "ok": true,
@@ -4213,7 +4213,7 @@
       },
       "raptor_score": 34.5,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XESD.DE": {
       "ok": true,
@@ -4251,7 +4251,7 @@
       },
       "raptor_score": 34.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SPXE.MI": {
       "ok": true,
@@ -4289,7 +4289,7 @@
       },
       "raptor_score": 33.3,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IBZL.MI": {
       "ok": true,
@@ -4331,7 +4331,7 @@
       },
       "raptor_score": 32.6,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SVE.MI": {
       "ok": true,
@@ -4365,7 +4365,7 @@
       },
       "raptor_score": 32.1,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SPXJ.MI": {
       "ok": true,
@@ -4403,7 +4403,7 @@
       },
       "raptor_score": 30.7,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "AUHEUA.MI": {
       "ok": true,
@@ -4441,7 +4441,7 @@
       },
       "raptor_score": 28.1,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "LEER.DE": {
       "ok": true,
@@ -4479,7 +4479,7 @@
       },
       "raptor_score": 28.0,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XCS3.DE": {
       "ok": true,
@@ -4517,7 +4517,7 @@
       },
       "raptor_score": 27.7,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SAUS.MI": {
       "ok": true,
@@ -4555,7 +4555,7 @@
       },
       "raptor_score": 25.9,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "FLXI.MI": {
       "ok": true,
@@ -4593,7 +4593,7 @@
       },
       "raptor_score": 25.0,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EST.MI": {
       "ok": true,
@@ -4631,7 +4631,7 @@
       },
       "raptor_score": 22.6,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SRSA.MI": {
       "ok": true,
@@ -4669,7 +4669,7 @@
       },
       "raptor_score": 21.4,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SAUDI.MI": {
       "ok": true,
@@ -4698,7 +4698,7 @@
       "scenari": {},
       "raptor_score": 19.2,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XCHA.DE": {
       "ok": true,
@@ -4736,7 +4736,7 @@
       },
       "raptor_score": 14.1,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "FLXT.MI": {
       "ok": true,
@@ -4770,7 +4770,7 @@
       },
       "raptor_score": 12.9,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XBAS.DE": {
       "ok": true,
@@ -4799,7 +4799,7 @@
       "scenari": {},
       "raptor_score": 8.6,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XFVT.DE": {
       "ok": true,
@@ -4828,7 +4828,7 @@
       "scenari": {},
       "raptor_score": 7.6,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "MEUD.PA": {
       "ok": true,
@@ -4839,17 +4839,17 @@
       "geo": "",
       "livelli": [],
       "source": "geografia/new_area",
-      "price": 325.35,
-      "chg_1w": 3.55,
-      "chg_1m": 3.17,
-      "chg_3m": 3.24,
-      "chg_6m": 3.2,
-      "chg_ytd": 13.23,
-      "chg_1y": 14.16,
-      "total_return_1y": 14.16,
-      "volatility_1y": 13.81,
-      "var_95_1y": 21.89,
-      "sharpe_1y": 0.7,
+      "price": 326.7,
+      "chg_1w": 4.95,
+      "chg_1m": 4.41,
+      "chg_3m": 3.68,
+      "chg_6m": 3.98,
+      "chg_ytd": 13.7,
+      "chg_1y": 14.63,
+      "total_return_1y": 14.63,
+      "volatility_1y": 13.79,
+      "var_95_1y": 21.83,
+      "sharpe_1y": 0.73,
       "max_dd_1y": -9.35,
       "div_yield": null,
       "dividends_ttm": null,
@@ -4857,7 +4857,7 @@
       "scenari": {},
       "raptor_score": 48.8,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "NQSE.DE": {
       "ok": true,
@@ -4895,7 +4895,7 @@
       },
       "raptor_score": 47.2,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IQQ9.DE": {
       "ok": true,
@@ -4937,7 +4937,7 @@
       },
       "raptor_score": 44.0,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "NTSZ.DE": {
       "ok": true,
@@ -4966,7 +4966,7 @@
       "scenari": {},
       "raptor_score": 39.9,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "ISAC.MI": {
       "ok": true,
@@ -4995,7 +4995,7 @@
       "scenari": {},
       "raptor_score": 39.4,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SJPA.MI": {
       "ok": true,
@@ -5033,7 +5033,7 @@
       },
       "raptor_score": 39.3,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CSCA.MI": {
       "ok": true,
@@ -5071,7 +5071,7 @@
       },
       "raptor_score": 35.1,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IUSE.MI": {
       "ok": true,
@@ -5109,7 +5109,7 @@
       },
       "raptor_score": 33.5,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "ALAT.MI": {
       "ok": true,
@@ -5147,7 +5147,7 @@
       },
       "raptor_score": 33.4,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IWDE.MI": {
       "ok": true,
@@ -5185,7 +5185,7 @@
       },
       "raptor_score": 32.7,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CAHEUA.MI": {
       "ok": true,
@@ -5223,7 +5223,7 @@
       },
       "raptor_score": 31.6,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IJPE.MI": {
       "ok": true,
@@ -5261,7 +5261,7 @@
       },
       "raptor_score": 31.4,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XDEE.DE": {
       "ok": true,
@@ -5295,7 +5295,7 @@
       },
       "raptor_score": 31.3,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SEMA.MI": {
       "ok": true,
@@ -5333,7 +5333,7 @@
       },
       "raptor_score": 30.7,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IAPD.MI": {
       "ok": true,
@@ -5375,7 +5375,7 @@
       },
       "raptor_score": 30.1,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "LTAM.MI": {
       "ok": true,
@@ -5417,7 +5417,7 @@
       },
       "raptor_score": 29.1,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "JRGE.MI": {
       "ok": true,
@@ -5451,7 +5451,7 @@
       },
       "raptor_score": 27.7,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SXRU.DE": {
       "ok": true,
@@ -5489,7 +5489,7 @@
       },
       "raptor_score": 26.1,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CSPXJ.MI": {
       "ok": true,
@@ -5527,7 +5527,7 @@
       },
       "raptor_score": 25.1,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "LAFRI.MI": {
       "ok": true,
@@ -5569,7 +5569,7 @@
       },
       "raptor_score": 15.9,
       "raptor_signal": "WATCH",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IQQF.DE": {
       "ok": true,
@@ -5601,7 +5601,7 @@
           "label": "Crisi 2008"
         },
         "covid": {
-          "drawdown_pct": -21.71,
+          "drawdown_pct": -21.72,
           "label": "Covid 2020"
         },
         "inflazione": {
@@ -5611,7 +5611,7 @@
       },
       "raptor_score": 14.8,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CSEMAS.MI": {
       "ok": true,
@@ -5649,7 +5649,7 @@
       },
       "raptor_score": 14.4,
       "raptor_signal": "SELL",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "DFSV.DE": {
       "ok": true,
@@ -5678,7 +5678,7 @@
       "scenari": {},
       "raptor_score": 58.6,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "STTX.MI": {
       "ok": true,
@@ -5716,7 +5716,7 @@
       },
       "raptor_score": 109.7,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SXLC.MI": {
       "ok": true,
@@ -5754,7 +5754,7 @@
       },
       "raptor_score": 72.8,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WTEL.MI": {
       "ok": true,
@@ -5783,7 +5783,7 @@
       "scenari": {},
       "raptor_score": 74.0,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "AIAI.MI": {
       "ok": true,
@@ -5821,7 +5821,7 @@
       },
       "raptor_score": 46.2,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "AINF.MI": {
       "ok": true,
@@ -5850,7 +5850,7 @@
       "scenari": {},
       "raptor_score": 50.4,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "AIQE.MI": {
       "ok": true,
@@ -5879,7 +5879,7 @@
       "scenari": {},
       "raptor_score": 52.6,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "GOAI.MI": {
       "ok": true,
@@ -5917,7 +5917,7 @@
       },
       "raptor_score": 45.8,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "JEDI.MI": {
       "ok": true,
@@ -5951,7 +5951,7 @@
       },
       "raptor_score": 43.8,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "DGTL.MI": {
       "ok": true,
@@ -5989,7 +5989,7 @@
       },
       "raptor_score": 42.6,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "CTEK.MI": {
       "ok": true,
@@ -6023,7 +6023,7 @@
       },
       "raptor_score": 39.7,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "ARMI.MI": {
       "ok": true,
@@ -6052,7 +6052,7 @@
       "scenari": {},
       "raptor_score": 43.1,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "ARMR.MI": {
       "ok": true,
@@ -6081,7 +6081,7 @@
       "scenari": {},
       "raptor_score": 43.1,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "DFND.MI": {
       "ok": true,
@@ -6110,7 +6110,7 @@
       "scenari": {},
       "raptor_score": 42.2,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WDEF.MI": {
       "ok": true,
@@ -6139,7 +6139,7 @@
       "scenari": {},
       "raptor_score": 42.1,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "LOCK.MI": {
       "ok": true,
@@ -6177,7 +6177,7 @@
       },
       "raptor_score": 46.0,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "VPN.MI": {
       "ok": true,
@@ -6211,7 +6211,7 @@
       },
       "raptor_score": 46.5,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "ELCR.MI": {
       "ok": true,
@@ -6240,7 +6240,7 @@
       "scenari": {},
       "raptor_score": 40.3,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WNDE.MI": {
       "ok": true,
@@ -6269,7 +6269,7 @@
       "scenari": {},
       "raptor_score": 36.5,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "NUCL.MI": {
       "ok": true,
@@ -6298,7 +6298,7 @@
       "scenari": {},
       "raptor_score": 47.4,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XNGI.MI": {
       "ok": true,
@@ -6332,7 +6332,7 @@
       },
       "raptor_score": 49.7,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EDOC.MI": {
       "ok": true,
@@ -6366,7 +6366,7 @@
       },
       "raptor_score": 42.7,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "LABL.MI": {
       "ok": true,
@@ -6395,7 +6395,7 @@
       "scenari": {},
       "raptor_score": 36.9,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "ECAR.MI": {
       "ok": true,
@@ -6433,7 +6433,7 @@
       },
       "raptor_score": 38.3,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EMOVE.MI": {
       "ok": true,
@@ -6462,7 +6462,7 @@
       "scenari": {},
       "raptor_score": 29.3,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "LITM.MI": {
       "ok": true,
@@ -6491,7 +6491,7 @@
       "scenari": {},
       "raptor_score": 36.9,
       "raptor_signal": "EXIT2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "SCITY.MI": {
       "ok": true,
@@ -6529,7 +6529,7 @@
       },
       "raptor_score": 31.8,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "REMX.MI": {
       "ok": true,
@@ -6563,7 +6563,7 @@
       },
       "raptor_score": 46.5,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "METAA.MI": {
       "ok": true,
@@ -6592,7 +6592,7 @@
       "scenari": {},
       "raptor_score": 35.9,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "EBUY.MI": {
       "ok": true,
@@ -6621,7 +6621,7 @@
       "scenari": {},
       "raptor_score": 45.0,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "XMOV.MI": {
       "ok": true,
@@ -6655,7 +6655,7 @@
       },
       "raptor_score": 44.1,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "MTVS.MI": {
       "ok": true,
@@ -6689,7 +6689,7 @@
       },
       "raptor_score": 51.8,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WGRO.MI": {
       "ok": true,
@@ -6718,7 +6718,7 @@
       "scenari": {},
       "raptor_score": 33.8,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "ROBO.MI": {
       "ok": true,
@@ -6756,7 +6756,7 @@
       },
       "raptor_score": 46.3,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "BOTZ.MI": {
       "ok": true,
@@ -6790,7 +6790,7 @@
       },
       "raptor_score": 47.4,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "FAMMWS.MI": {
       "ok": true,
@@ -6824,7 +6824,7 @@
       },
       "raptor_score": 41.1,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "MLPS.MI": {
       "ok": true,
@@ -6862,7 +6862,7 @@
       },
       "raptor_score": 37.6,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "WMGT.MI": {
       "ok": true,
@@ -6891,7 +6891,7 @@
       "scenari": {},
       "raptor_score": 34.3,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "KWBE.MI": {
       "ok": true,
@@ -6925,7 +6925,7 @@
       },
       "raptor_score": 31.6,
       "raptor_signal": "BUY1",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     },
     "IVAI.MI": {
       "ok": true,
@@ -6954,7 +6954,7 @@
       "scenari": {},
       "raptor_score": 45.7,
       "raptor_signal": "BUY2",
-      "ts": "2026-12-24T23:48:51.346886+00:00"
+      "ts": "2026-12-25T23:36:15.290781+00:00"
     }
   }
 }
