@@ -4,6 +4,143 @@
   "note": "Storico movimenti Layer 2 — aggiornato ogni sera da fetch_rwm.py",
   "entries": [
     {
+      "data": "29/12/2026 02:38",
+      "regime": "ESPANSIONE",
+      "n_entrati": 13,
+      "n_usciti": 25,
+      "entrati": [
+        {
+          "ticker": "BRIJ.MI",
+          "source": "tematici/media"
+        },
+        {
+          "ticker": "CHIP.MI",
+          "source": "tematici/semiconduttori"
+        },
+        {
+          "ticker": "EPRE.MI",
+          "source": "tematici/infrastrutture"
+        },
+        {
+          "ticker": "ESPY.MI",
+          "source": "tematici/media"
+        },
+        {
+          "ticker": "FINX.MI",
+          "source": "tematici/digitale"
+        },
+        {
+          "ticker": "GCLE.MI",
+          "source": "tematici/energia"
+        },
+        {
+          "ticker": "ICBR.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "ISPY.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "QUAD.MI",
+          "source": "tematici/altro"
+        },
+        {
+          "ticker": "ROE.MI",
+          "source": "tematici/altro"
+        },
+        {
+          "ticker": "WCBR.MI",
+          "source": "tematici/difesa"
+        },
+        {
+          "ticker": "XDER.MI",
+          "source": "tematici/ai_tech"
+        },
+        {
+          "ticker": "XRES.MI",
+          "source": "tematici/infrastrutture"
+        }
+      ],
+      "usciti": [
+        {
+          "ticker": "AIAI.MI"
+        },
+        {
+          "ticker": "AINF.MI"
+        },
+        {
+          "ticker": "BOTZ.MI"
+        },
+        {
+          "ticker": "DFND.MI"
+        },
+        {
+          "ticker": "DFNS.MI"
+        },
+        {
+          "ticker": "DFSV.DE"
+        },
+        {
+          "ticker": "EDOC.MI"
+        },
+        {
+          "ticker": "ELCR.MI"
+        },
+        {
+          "ticker": "EMOVE.MI"
+        },
+        {
+          "ticker": "JEDI.MI"
+        },
+        {
+          "ticker": "KWBE.MI"
+        },
+        {
+          "ticker": "LITM.MI"
+        },
+        {
+          "ticker": "NTSG.MI"
+        },
+        {
+          "ticker": "NTSX.MI"
+        },
+        {
+          "ticker": "NUCL.MI"
+        },
+        {
+          "ticker": "SCITY.MI"
+        },
+        {
+          "ticker": "STTX.MI"
+        },
+        {
+          "ticker": "VUSA.MI"
+        },
+        {
+          "ticker": "WGRO.MI"
+        },
+        {
+          "ticker": "WMGT.MI"
+        },
+        {
+          "ticker": "WRTY.MI"
+        },
+        {
+          "ticker": "WS5X.MI"
+        },
+        {
+          "ticker": "WSPE.MI"
+        },
+        {
+          "ticker": "WSPX.MI"
+        },
+        {
+          "ticker": "WWRD.MI"
+        }
+      ]
+    },
+    {
       "data": "25/12/2026 23:36",
       "regime": "ESPANSIONE",
       "n_entrati": 0,
