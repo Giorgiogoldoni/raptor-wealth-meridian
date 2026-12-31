@@ -4,6 +4,141 @@
   "note": "Storico movimenti Layer 2 — aggiornato ogni sera da fetch_rwm.py",
   "entries": [
     {
+      "data": "31/12/2026 00:41",
+      "regime": "NEUTRO",
+      "n_entrati": 11,
+      "n_usciti": 27,
+      "entrati": [
+        {
+          "ticker": "CLOU.MI",
+          "source": "tematici/ai_tech"
+        },
+        {
+          "ticker": "HEAL.MI",
+          "source": "tematici/salute"
+        },
+        {
+          "ticker": "METAJ.MI",
+          "source": "tematici/risorse"
+        },
+        {
+          "ticker": "NRJC.MI",
+          "source": "tematici/energia"
+        },
+        {
+          "ticker": "RENW.MI",
+          "source": "tematici/energia"
+        },
+        {
+          "ticker": "STNX.MI",
+          "source": "settoriali/europa"
+        },
+        {
+          "ticker": "SXLE.MI",
+          "source": "settoriali/usa"
+        },
+        {
+          "ticker": "VEGI.MI",
+          "source": "tematici/risorse"
+        },
+        {
+          "ticker": "WGRO.MI",
+          "source": "tematici/acqua"
+        },
+        {
+          "ticker": "WNRG.MI",
+          "source": "settoriali/mondo"
+        },
+        {
+          "ticker": "XMOV.MI",
+          "source": "tematici/digitale"
+        }
+      ],
+      "usciti": [
+        {
+          "ticker": "ARMI.MI"
+        },
+        {
+          "ticker": "ARMR.MI"
+        },
+        {
+          "ticker": "BOTZ.MI"
+        },
+        {
+          "ticker": "BRIJ.MI"
+        },
+        {
+          "ticker": "CURE.MI"
+        },
+        {
+          "ticker": "CYBO.MI"
+        },
+        {
+          "ticker": "DOCT.MI"
+        },
+        {
+          "ticker": "EBUY.MI"
+        },
+        {
+          "ticker": "ECOM.MI"
+        },
+        {
+          "ticker": "EPRE.MI"
+        },
+        {
+          "ticker": "METAA.MI"
+        },
+        {
+          "ticker": "NTSG.MI"
+        },
+        {
+          "ticker": "NTSX.MI"
+        },
+        {
+          "ticker": "QUAD.MI"
+        },
+        {
+          "ticker": "ROBO.MI"
+        },
+        {
+          "ticker": "SCITY.MI"
+        },
+        {
+          "ticker": "STTX.MI"
+        },
+        {
+          "ticker": "SXLC.MI"
+        },
+        {
+          "ticker": "VPN.MI"
+        },
+        {
+          "ticker": "VUSA.MI"
+        },
+        {
+          "ticker": "WDEF.MI"
+        },
+        {
+          "ticker": "WRTY.MI"
+        },
+        {
+          "ticker": "WS5X.MI"
+        },
+        {
+          "ticker": "WSPE.MI"
+        },
+        {
+          "ticker": "WSPX.MI"
+        },
+        {
+          "ticker": "WWRD.MI"
+        },
+        {
+          "ticker": "XRES.MI"
+        }
+      ]
+    },
+    {
       "data": "30/12/2026 00:58",
       "regime": "ESPANSIONE",
       "n_entrati": 17,
